@@ -197,6 +197,10 @@ main h2 {
     gap: 10px;
 }
 
+#atalhos h2 {
+    margin-top: 10px;
+}
+
 #atalhos a {
     padding: 20px 12px;
     text-align: center;
