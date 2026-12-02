@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OcupaTech - Funcionários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <article id="titulo">
+            <h1>OcupaTech</h1>
+            <p>Clínica Ocupacional</p>
+        </article>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="medicos.html">Médicos</a>
+            <a href="funcionarios.html">Funcionários</a>
+            <a href="empresas.html">Empresas</a>
+            <a href="exames.html">Exames</a>
+            <a href="atendimentos.html">Atendimentos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tituloPainel">
+            <h2>Funcionários</h2>
+            <p>Gerencie os funcionários da clínica</p>
+        </section>
+
+        <section id="secaoDados" class="dois">
+            <article>
+                <p>Funcionários cadastrados</p>
+                <h3>14</h3>
+            </article>
+
+            <article>
+                <p>Empresas vinculadas</p>
+                <h3>4</h3>
+            </article>
+        </section>
+
+        <section class="painel">
+            <h2>Cadastrar Funcionário</h2>
+
+            <form class="formulario">
+                <article>
+                    <label>Nome completo</label>
+                    <input type="text" id="nomeFuncionario">
+                </article>
+
+                <article>
+                    <label>CPF</label>
+                    <input type="text" id="cpf">
+                </article>
+
+                <article>
+                    <label>Telefone</label>
+                    <input type="text" id="telefone">
+                </article>
+
+                <article>
+                    <label>Data de admissão</label>
+                    <input type="text" id="dataAdmissao">
+                </article>
+
+                <article>
+                    <label>Cargo</label>
+                    <input type="text" id="cargo">
+                </article>
+
+                <article>
+                    <label>Empresa</label>
+                    <select id="empresa">
+                        <option value="">Selecione</option>
+                        <option>SenaiTech</option>
+                        <option>AutoParts</option>
+                        <option>ConstruMax</option>
+                        <option>LogiBrasil</option>
+                    </select>
+                </article>
+            </form>
+
+            <button id="botaocadastro" class="verTodos">
+                Cadastrar Funcionário
+            </button>
+        </section>
+
+        <h2 id="h2Funcionarios">Funcionários Cadastrados</h2>
+
+        <section class="cardsFuncionarios">
+            <article class="cardFuncionario">
+                <h4>Rafael Vieira</h4>
+                <p class="nomeEmpresa">SenaiTech</p>
+                <p>CPF: 10020304059</p>
+                <p>Telefone: 19981123001</p>
+                <p>Cargo: Operador de Máquinas</p>
+                <p>Admissão: 15/03/2022</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Pedro Henrique</h4>
+                <p class="nomeEmpresa">SenaiTech</p>
+                <p>CPF: 20980100003</p>
+                <p>Telefone: 19981321002</p>
+                <p>Cargo: Analista Administrativo</p>
+                <p>Admissão: 01/08/2023</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Sophia Carolina</h4>
+                <p class="nomeEmpresa">SenaiTech</p>
+                <p>CPF: 10098722201</p>
+                <p>Telefone: 19981456003</p>
+                <p>Cargo: Soldador</p>
+                <p>Admissão: 12/05/2021</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Mateus Silva</h4>
+                <p class="nomeEmpresa">SenaiTech</p>
+                <p>CPF: 21233354475</p>
+                <p>Telefone: 19981654004</p>
+                <p>Cargo: Auxiliar de Produção</p>
+                <p>Admissão: 10/01/2024</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Gabriel Santos</h4>
+                <p class="nomeEmpresa">AutoParts</p>
+                <p>CPF: 10987642223</p>
+                <p>Telefone: 19981000005</p>
+                <p>Cargo: Mecânico Industrial</p>
+                <p>Admissão: 20/06/2020</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Juliana Ferreira</h4>
+                <p class="nomeEmpresa">AutoParts</p>
+                <p>CPF: 11222309876</p>
+                <p>Telefone: 19981000006</p>
+                <p>Cargo: Supervisora de Produção</p>
+                <p>Admissão: 13/02/2023</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Pedro Martins</h4>
+                <p class="nomeEmpresa">AutoParts</p>
+                <p>CPF: 19896675802</p>
+                <p>Telefone: 19981000007</p>
+                <p>Cargo: Operador de Empilhadeira</p>
+                <p>Admissão: 18/04/2024</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Camila Rodrigues</h4>
+                <p class="nomeEmpresa">AutoParts</p>
+                <p>CPF: 10000033392</p>
+                <p>Telefone: 19981000008</p>
+                <p>Cargo: Inspetora de Qualidade</p>
+                <p>Admissão: 05/09/2022</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Bruno Ribeiro</h4>
+                <p class="nomeEmpresa">ConstruMax</p>
+                <p>CPF: 17392220192</p>
+                <p>Telefone: 19981000009</p>
+                <p>Cargo: Pedreiro</p>
+                <p>Admissão: 22/07/2021</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Fernanda Lima</h4>
+                <p class="nomeEmpresa">ConstruMax</p>
+                <p>CPF: 20999836281</p>
+                <p>Telefone: 19981000010</p>
+                <p>Cargo: Engenheira Civil</p>
+                <p>Admissão: 08/11/2023</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Matheus Gomes</h4>
+                <p class="nomeEmpresa">ConstruMax</p>
+                <p>CPF: 39090173482</p>
+                <p>Telefone: 19981000011</p>
+                <p>Cargo: Eletricista</p>
+                <p>Admissão: 15/01/2025</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Amanda Souza</h4>
+                <p class="nomeEmpresa">ConstruMax</p>
+                <p>CPF: 22201982237</p>
+                <p>Telefone: 19981000012</p>
+                <p>Cargo: Técnica de Segurança do Trabalho</p>
+                <p>Admissão: 03/06/2024</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Diego Pereira</h4>
+                <p class="nomeEmpresa">LogiBrasil</p>
+                <p>CPF: 10293748555</p>
+                <p>Telefone: 19981000013</p>
+                <p>Cargo: Motorista</p>
+                <p>Admissão: 19/10/2020</p>
+            </article>
+
+            <article class="cardFuncionario">
+                <h4>Felipe Barbosa</h4>
+                <p class="nomeEmpresa">LogiBrasil</p>
+                <p>CPF: 10293456767</p>
+                <p>Telefone: 19981000015</p>
+                <p>Cargo: Conferente</p>
+                <p>Admissão: 25/05/2023</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy Clínica de Saúde Ocupacional</p>
+        <p>Feito Por: Ocupa-Tech</p>
+    </footer>
+
+    <script src="funcionarios.js"></script>
+</body>
+</html>

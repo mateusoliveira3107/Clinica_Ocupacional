@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OcupaTech - Médicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <article id="titulo">
+            <h1>OcupaTech</h1>
+            <p>Clínica Ocupacional</p>
+        </article>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="medicos.html">Médicos</a>
+            <a href="funcionarios.html">Funcionários</a>
+            <a href="empresas.html">Empresas</a>
+            <a href="exames.html">Exames</a>
+            <a href="atendimentos.html">Atendimentos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tituloPainel">
+            <h2>Médicos</h2>
+            <p>Gerencie os médicos da clínica</p>
+        </section>
+
+        <section id="secaoDados" class="tres">
+            <article>
+                <p>Médicos cadastrados</p>
+                <h3>10</h3>
+            </article>
+
+            <article>
+                <p>Médicos ativos</p>
+                <h3>8</h3>
+            </article>
+
+            <article>
+                <p>Médicos inativos</p>
+                <h3>2</h3>
+            </article>
+        </section>
+
+        <section class="painel">
+            <h2>Cadastrar Médico</h2>
+
+            <form class="formulario">
+                <article>
+                    <label>Nome</label>
+                    <input type="text" id="nomeMedico">
+                </article>
+
+                <article>
+                    <label>CPF</label>
+                    <input type="text" id="cpf">
+                </article>
+
+                <article>
+                    <label>CRM</label>
+                    <input type="text" id="crm">
+                </article>
+
+                <article>
+                    <label>Telefone</label>
+                    <input type="text" id="telefone">
+                </article>
+            </form>
+
+            <button id="botaocadastro" class="verTodos">
+                Cadastrar Médico
+            </button>
+        </section>
+
+        <h2 id="h2Medicos">Médicos Cadastrados</h2>
+
+        <section class="cardsMedicos">
+            <article class="cardMedico">
+                <h4>Celso Ricardo</h4>
+                <p>CRM: SP100001</p>
+                <p>CPF: 20100908372</p>
+                <p>Telefone: 19982000001</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Bruno Augusto</h4>
+                <p>CRM: SP100002</p>
+                <p>CPF: 20098763311</p>
+                <p>Telefone: 19982000002</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Eduardo Ribeiro</h4>
+                <p>CRM: SP100003</p>
+                <p>CPF: 20988765499</p>
+                <p>Telefone: 19982000003</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Renata Carvalho</h4>
+                <p>CRM: SP100004</p>
+                <p>CPF: 29805793703</p>
+                <p>Telefone: 19982000004</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Marcelo Fernandes</h4>
+                <p>CRM: SP100005</p>
+                <p>CPF: 30988555771</p>
+                <p>Telefone: 19982000005</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Cristina Martins</h4>
+                <p>CRM: SP100006</p>
+                <p>CPF: 29044499955</p>
+                <p>Telefone: 19982000006</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Andre Moreira</h4>
+                <p>CRM: SP100007</p>
+                <p>CPF: 20981764456</p>
+                <p>Telefone: 19982000007</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Daniela Gomes</h4>
+                <p>CRM: SP100008</p>
+                <p>CPF: 29983374892</p>
+                <p>Telefone: 19982000008</p>
+                <p class="situacaoMedico">Ativo</p>
+                <button class="botaoAtiva">Desativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Roberto Azevedo</h4>
+                <p>CRM: SP100009</p>
+                <p>CPF: 39009111223</p>
+                <p>Telefone: 19982000009</p>
+                <p class="situacaoMedico medicoInativo">Inativo</p>
+                <button class="botaoAtiva">Ativar</button>
+            </article>
+
+            <article class="cardMedico">
+                <h4>Luciana Cardoso</h4>
+                <p>CRM: SP100010</p>
+                <p>CPF: 24414410928</p>
+                <p>Telefone: 19982000010</p>
+                <p class="situacaoMedico medicoInativo">Inativo</p>
+                <button class="botaoAtiva">Ativar</button>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy Clínica de Saúde Ocupacional</p>
+        <p>Feito Por: Ocupa-Tech</p>
+    </footer>
+
+    <script src="medicos.js"></script>
+</body>
+</html>
