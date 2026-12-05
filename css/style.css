@@ -223,8 +223,7 @@ main h2 {
 }
 
 #resumo strong {
-    color: var(--verde-escuro);
-    font-size: 20px;
+    font-size: 16px;
 }
 
 #totalatendimentos {
@@ -253,17 +252,43 @@ main h2 {
 .partepreenchida {
     height: 100%;
     border-radius: 100px;
-    background-color: #10857d;
 }
 
 #barra1 {
     grid-template-columns: 1fr 1fr; /* primeira barra é 4 de 8, então é 50% */
 }
+#barra1 .partepreenchida {
+    background-color: #0a887f;
+}
+#barra1texto {
+    color: #0a887f;
+}
+
 #barra2 {
     grid-template-columns: 1fr 4fr; /* a segunda barra é 2 de 8, é o mesmo que 1 de 4 */
 }
+#barra2 .partepreenchida {
+    background-color: #148e9e;
+}
+#barra2texto {
+    color: #148e9e;
+}
+
 #barra3, #barra4 {
     grid-template-columns: 1fr 7fr; /* barras 3 e 4 são 1 de 8 */
+}
+#barra3 .partepreenchida {
+    background-color: #fc8618;
+}
+#barra3texto {
+    color: #fc8618;
+}
+
+#barra4 .partepreenchida {
+    background-color: #59746f;
+}
+#barra4texto {
+    color: #59746f;
 }
 
 #atalhos article {
