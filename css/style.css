@@ -214,11 +214,12 @@ main h2 {
     gap: 10px;
     font-size: 14px;
     margin: 2.5px;
-    padding: 0 5px;
+    padding: 0 10px;
     margin-bottom: 0;
 }
+
 #totalatendimentos {
-    border-bottom: solid 2px var(--cor-da-linha);;
+    border-bottom: solid 2px var(--cor-da-linha);
 }
 
 #resumo strong {
@@ -226,19 +227,31 @@ main h2 {
     font-size: 20px;
 }
 
+#totalatendimentos {
+    background-color: var(--cinza-medio);
+}
+#totalatendimentos p {
+    color: var(--verde-bem-escuro-2);
+}
+#totalatendimentos strong {
+    font-size: 24px;
+}
+
 #resumo article {
     border: none;
-    padding: 0;
+    padding: 7px 0 0 0;
     box-shadow: none;
 }
 .barra {
     display: grid;
-    height: 8px;
+    margin: 0 9px 0 9px;
+    margin-top: -3px;
+    height: 7px;
     background-color: #d6e0e0;
     border-radius: 100px;
 }
 .partepreenchida {
-    height: 8px;
+    height: 100%;
     border-radius: 100px;
     background-color: #10857d;
 }
