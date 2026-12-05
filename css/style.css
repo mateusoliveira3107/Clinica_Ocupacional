@@ -25,12 +25,11 @@ body {
     padding: 0;
     background: linear-gradient(280deg,#f5feff, #d5e4e3, #cbdfdd, #b2cddd);
     display: grid;
-    grid-template-columns: 340px minmax(0, 1fr);
+    grid-template-columns: 340px 1fr;
 }
 
 #navbar {
     position: fixed;
-    top: 0;
     background-color: rgb(237, 245, 245);
     box-shadow: 6px 0 10px var(--cor-da-sombra);
     height: 100%;
@@ -75,7 +74,7 @@ body {
     display: flex;
     flex-direction: column;
     margin-top: 20px;
-    gap: 20px;
+    gap: 15px;
     padding: 0 20px;
 }
 
@@ -112,27 +111,6 @@ main {
     gap: 25px;
     grid-column: 2;
     min-width: 0;
-}
-
-#barra1 {
-    display: grid;
-    padding: 0;
-    grid-template-columns: 8fr 2fr;
-}
-
-#barra1 #primeiro {
-    margin: 0;
-    padding: 10px;
-    border-radius: 50px 0 0 50px;
-    width: 100px;
-    background-color: #087f78;
-}
-
-#barra1 #segundo {
-    margin: 0;
-    padding: 10px;
-    border-radius: 0 50px 50px 0;
-    width: 100px;
 }
 
 #tituloPainel h2 {
@@ -219,7 +197,7 @@ main h2 {
     text-decoration: none;
     color: var(--branco);
     border-radius: 10px;
-    padding: 15px;
+    padding: 15px 20px;
     background-color: var(--azul-claro);
     transition: all 0.2s ease;
 }
@@ -234,15 +212,45 @@ main h2 {
     justify-content: space-between;
     align-items: center;
     gap: 10px;
-    border-bottom: solid 2px var(--cor-da-linha);
     font-size: 14px;
     margin: 2.5px;
     padding: 0 5px;
+    margin-bottom: 0;
+}
+#totalatendimentos {
+    border-bottom: solid 2px var(--cor-da-linha);;
 }
 
 #resumo strong {
     color: var(--verde-escuro);
     font-size: 20px;
+}
+
+#resumo article {
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+.barra {
+    display: grid;
+    height: 8px;
+    background-color: #d6e0e0;
+    border-radius: 100px;
+}
+.partepreenchida {
+    height: 8px;
+    border-radius: 100px;
+    background-color: #10857d;
+}
+
+#barra1 {
+    grid-template-columns: 1fr 1fr; /* primeira barra é 4 de 8, então é 50% */
+}
+#barra2 {
+    grid-template-columns: 1fr 4fr; /* a segunda barra é 2 de 8, é o mesmo que 1 de 4 */
+}
+#barra3, #barra4 {
+    grid-template-columns: 1fr 7fr; /* barras 3 e 4 são 1 de 8 */
 }
 
 #atalhos article {
@@ -476,8 +484,8 @@ footer p {
         width: 280px;
     }
     #navbar #titulo h1 {
-        margin: 0;
-        font-size: 34px;
+        margin-top: 5px;
+        font-size: 28px;
     }
 
     .cardsFuncionarios, .cardsEmpresas, .cardsMedicos, .cardsExames, .cardsAtendimentos {
@@ -499,9 +507,21 @@ footer p {
         width: auto;
     }
 
+    #navbar #titulo section {
+        display: flex;
+        justify-content: center;
+    }
     #navbar #titulo {
         text-align: center;
     }
+
+    #navbar #titulo img {
+        width: 50px;
+    }
+    #navbar #titulo h1 {
+        font-size: 34px;
+    }
+
     #selecaoExames {
         grid-template-columns: repeat(2, 1fr);
     }
