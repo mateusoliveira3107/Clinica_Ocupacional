@@ -15,6 +15,10 @@
   --cinza: #02010198;
 }
 
+img {
+    max-width: 100%;
+}
+
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     margin: 0;
@@ -27,7 +31,7 @@ body {
 #navbar {
     position: fixed;
     top: 0;
-    background: linear-gradient(90deg,rgb(233, 255, 252), rgb(244, 255, 254), var(--branco));
+    background-color: rgb(237, 245, 245);
     box-shadow: 6px 0 10px var(--cor-da-sombra);
     height: 100%;
     width: 340px;
@@ -36,18 +40,35 @@ body {
 #navbar #titulo {
     color: var(--branco);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background: linear-gradient(#21b7c2, #2eb4be, #2ebac4);
+    background: linear-gradient(#095d68, #096e75);
     font-weight: bolder;
     padding: 25px 30px;
 }
 
+#navbar #titulo section {
+    display: flex;
+    gap: 5px;
+}
+
+#navbar #titulo img {
+    width: 20%;
+}
+
+.icone {
+    width: 23px;
+    margin: -5px 0 -5px 0;
+}
+
 #navbar #titulo h1 {
     margin: 0;
-    font-size: 34px;
+    margin-top: 10px;
+    font-size: 30px;
 }
 
 #navbar #titulo p {
     font-size: 18px;
+    margin-top: 5px;
+    font-weight: 400;
 }
 
 #navbar nav {
@@ -59,17 +80,29 @@ body {
 }
 
 #navbar nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     text-decoration: none;
-    color: var(--verde-bem-escuro-2);
     font-size: 18px;
-    padding: 15px;
+    padding: 17px;
     border-radius: 10px;
     transition: all 0.2s ease;
 }
 
+.outraPag {
+    color: var(--verde-bem-escuro-2);
+}
+.pagAtual {
+    color: white;
+    background-color: #07bda4;
+}
+
 #navbar nav a:hover {
     color: var(--branco);
-    background-color: var(--verde-agua-claro);
+    background-color: #03968a;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3);
 }
 
 main {
@@ -78,7 +111,28 @@ main {
     flex-direction: column;
     gap: 25px;
     grid-column: 2;
-min-width: 0;
+    min-width: 0;
+}
+
+#barra1 {
+    display: grid;
+    padding: 0;
+    grid-template-columns: 8fr 2fr;
+}
+
+#barra1 #primeiro {
+    margin: 0;
+    padding: 10px;
+    border-radius: 50px 0 0 50px;
+    width: 100px;
+    background-color: #087f78;
+}
+
+#barra1 #segundo {
+    margin: 0;
+    padding: 10px;
+    border-radius: 0 50px 50px 0;
+    width: 100px;
 }
 
 #tituloPainel h2 {
