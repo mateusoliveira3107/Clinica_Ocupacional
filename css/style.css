@@ -86,7 +86,7 @@ body {
     font-size: 18px;
     padding: 17px;
     border-radius: 10px;
-    transition: all 0.2s ease;
+    transition: all 0.3s ease;
 }
 
 .outraPag {
@@ -200,11 +200,13 @@ main h2 {
     padding: 15px 20px;
     background-color: var(--azul-claro);
     transition: all 0.2s ease;
+    box-shadow: 1px 6px 6px var(--cor-da-sombra);
 }
 
 .verTodos:hover {
     background-color: var(--azul-escuro);
-    transform: translateY(1px);
+    transform: translateY(2px);
+    box-shadow: 0 3px 4px var(--cor-da-sombra);
 }
 
 #resumo section {
@@ -252,43 +254,36 @@ main h2 {
 .partepreenchida {
     height: 100%;
     border-radius: 100px;
+    background-color: #0a887f;
 }
 
 #barra1 {
-    grid-template-columns: 1fr 1fr; /* primeira barra é 4 de 8, então é 50% */
-}
-#barra1 .partepreenchida {
-    background-color: #0a887f;
-}
-#barra1texto {
-    color: #0a887f;
+    grid-template-columns: 4fr 9fr; /* primeira barra é 4 de 8, então é 50% */
 }
 
-#barra2 {
-    grid-template-columns: 1fr 4fr; /* a segunda barra é 2 de 8, é o mesmo que 1 de 4 */
-}
-#barra2 .partepreenchida {
-    background-color: #148e9e;
-}
-#barra2texto {
-    color: #148e9e;
+
+#barra2, #barra3 {
+    grid-template-columns: 2fr 9fr; /* a segunda barra é 2 de 8, é o mesmo que 1 de 4 */
 }
 
-#barra3, #barra4 {
-    grid-template-columns: 1fr 7fr; /* barras 3 e 4 são 1 de 8 */
-}
-#barra3 .partepreenchida {
-    background-color: #fc8618;
-}
-#barra3texto {
-    color: #fc8618;
+
+#barra4 {
+    grid-template-columns: 1fr 9fr; /* barras 3 e 4 são 1 de 8 */
 }
 
-#barra4 .partepreenchida {
-    background-color: #59746f;
+#areaAtualizarAtendimentos {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 10px;
 }
-#barra4texto {
-    color: #59746f;
+.painel {
+    display: flex;
+    flex-direction: column;
+}
+
+#secaoIniciarCancelar {
+    display: grid;
+    gap: 8px;
 }
 
 #atalhos article {
@@ -358,27 +353,70 @@ main h2 {
     min-width: 0;
 }
 
-.botaoCadastro {
-    margin-top: 20px;
-    padding: 12px 20px;
-    background-color: var(--azul-claro);
-    color: var(--branco);
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: all 0.2s ease;
-}
-
-#botaocadastro, #botaofinalizar {
+.botaocadastro, #botaofinalizar, #botaocancelar, #botaoiniciar {
     border: none;
     font-size: 14px;
     font-weight: bolder;
     cursor: pointer;
+    width: 98%;
+    align-self: center; /* novo conteúdo aprendido: alinhar o próprio elemento no centro. Funciona só com display flex*/
+}
+
+.botaocadastro {
+    width: 70%;
+    background: var(--azul-claro); /* deg de degree/graus */
+    transition: all 0.3s ease;
+}
+.botaocadastro:hover {
+    background: var(--azul-escuro)
+}
+
+#botaoiniciar {
+    background-color: #03968a;
+    transition: all 0.3s ease;
+}
+#botaoiniciar:hover {
+    background-color: var(--verde-escuro);
+}
+
+#botaofinalizar {
+    margin-top: auto;
 }
 
 .botaoCadastro:hover {
     background-color: var(--azul-escuro);
+}
+
+.formulario2 {
+    display: grid;
+    gap: 30px;
+}
+
+.formulario2 article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulario2 input, .formulario2 select {
+    padding: 12px;
+    border: 1px solid var(--cinza-medio);
+    border-radius: 6px;
+    background-color: var(--branco);
+    font-size: 14px;
+    font-family: inherit;
+    min-width: 0;
+}
+#botaocancelar {
+    background-color: #c72121;
+    color: rgb(241, 241, 241);
+    transition: all 0.3s ease;
+}
+#botaocancelar:hover {
+    background-color: #831212;
+    border-color: #831212;
+    transform: translateY(2px);
+    color: var(--branco);
 }
 
 .cardsEmpresas {
@@ -401,10 +439,20 @@ main h2 {
     grid-template-columns: repeat(2, 1fr);
 }
 
+#selecaoExames article {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 0;
+}
+
+#selecaoExames article input {
+    height: 15px;
+}
 #selecaoExames {
     display: grid;
-    grid-column: 1/-1; /* Pra ocupar tudo o espaço que tem*/
-    grid-template-columns: repeat(5, 1fr);
+    gap: 10px 80px;
+    grid-column: 1/-1; /* Para ocupar todo o espaço que tem*/
+    grid-template-columns: 1fr 1fr 1fr;
 }
 #selecaoExames article label {
     font-size: 14px;
@@ -453,7 +501,7 @@ main h2 {
     border-radius: 5px;
     cursor: pointer;
     margin-left: 10px;
-    transition: all 0.2s ease;
+    transition: all 0.3s ease;
     box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.5);
     width: 100px;
 }
@@ -530,7 +578,11 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
     }
     #selecaoExames {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #areaAtualizarAtendimentos {
+        grid-template-columns: 1fr;
     }
 }
 

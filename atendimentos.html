@@ -109,160 +109,161 @@
                 <select id="situacao">
                     <option>Não iniciado</option>
                     <option>Em andamento</option>
-                    <option>Cancelado</option>
                 </select>
             </article>
 
             <article>
                 <label>Data de início</label>
-                <input type="text" id="data1">
+                <input type="datetime-local" id="data1">
             </article>
             
             <section class="formulario" id="selecaoExames">
                 <article>
                     <label>Avaliação Clínica</label>
-                    <select id="simounao1">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao1">
                 </article>
 
                 <article>
                     <label>Teste de Audição</label>
-                    <select id="simounao2">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao2">
                 </article>
-
+                
                 <article>
                     <label>Teste de Respiração</label>
-                    <select id="simounao3">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao3">
                 </article>
-
+                
                 <article>
                     <label>Teste de Visão</label>
-                    <select id="simounao4">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao4">
                 </article>
 
                 <article>
                     <label>Hemograma</label>
-                    <select id="simounao5">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao5">
                 </article>
 
                 <article>
                     <label>Exame de Glicemia</label>
-                    <select id="simounao6">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao6">
                 </article>
 
                 <article>
                     <label>Eletrocardiograma</label>
-                    <select id="simounao7">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao7">
                 </article>
 
                 <article>
                     <label>Eletroencefalograma</label>
-                    <select id="simounao8">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao8">
                 </article>
 
                 <article>
                     <label>Radiografia</label>
-                    <select id="simounao9">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao9">
                 </article>
 
                 <article>
                     <label>Exame Toxicológico</label>
-                    <select id="simounao10">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao10">
                 </article>
 
                 <article>
                     <label>Avaliação Psicossocial</label>
-                    <select id="simounao11">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao11">
                 </article>
 
                 <article>
                     <label>Exame de Urina</label>
-                    <select id="simounao12">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao12">
                 </article>
 
                 <article>
                     <label>Exame de Colesterol</label>
-                    <select id="simounao13">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao13">
                 </article>
 
                 <article>
                     <label>Teste de Visão de Cores</label>
-                    <select id="simounao14">
-                        <option>Não</option>
-                        <option>Sim</option>
-                    </select>
+                    <input type="checkbox" id="simounao14">
                 </article>
             </section>
         </form>
 
-            <button id="botaocadastro" class="verTodos">Cadastrar Atendimento</button>
+            <button id="botaoenvio" class="verTodos botaocadastro">Cadastrar Atendimento</button>
         </section>
 
-        <section class="painel">
-            <h2>Finalizar atendimento</h2>
-            <form class="formulario">
-                <article>
-                    <label>Atendimento</label>
-                    <select id="qualAtendimento">
-                        <option value="">Selecione</option>
-                        <option>Atendimento 02 - Pedro Henrique</option>
-                        <option>Atendimento 05 - Camila Rodrigues</option>
-                    </select>
-                </article>
+        <section id="areaAtualizarAtendimentos">
+            <section class="painel">
+                <h2>Finalizar atendimento</h2>
+                <form class="formulario2">
+                    <article>
+                        <label>Atendimento</label>
+                        <select id="qualAtendimento">
+                            <option value="">Selecione</option>
+                            <option>Atendimento 02 - Pedro Henrique</option>
+                            <option>Atendimento 05 - Camila Rodrigues</option>
+                        </select>
+                    </article>
 
-                <article>
-                    <label>Resultado final</label>
-                    <select id="resultadofinal">
-                        <option>Apto</option>
-                        <option>Inapto</option>
-                    </select>
-                </article>
+                    <article>
+                        <label>Resultado final</label>
+                        <select id="resultadofinal">
+                            <option value="">Selecione</option>
+                            <option>Apto</option>
+                            <option>Inapto</option>
+                        </select>
+                    </article>
 
-                <article>
-                    <label>Data de término</label>
-                    <input type="text" id="data2">
-                </article>
-            </form>
+                    <article>
+                        <label>Data de término</label>
+                        <input type="datetime-local" id="datafinalizaratendimento">
+                    </article>
+                </form>
 
-            <button id="botaofinalizar" class="verTodos">Finalizar Atendimento</button>
+                <button id="botaofinalizar" class="verTodos">Finalizar Atendimento</button>
+            </section>
+
+            <article id="secaoIniciarCancelar">
+                <section class="painel">
+                    <h2>Iniciar atendimento</h2>
+                    <form class="formulario">
+                        <article>
+                            <label>Atendimento</label>
+                            <select id="atendimentoConcluir">
+                                <option value="">Selecione</option>
+                                <option>Atendimento 07 - Juliana Ferreira</option>
+                                <option>Atendimento 09 - Matheus Gomes</option>
+                            </select>
+                        </article>
+
+                        <article>
+                            <label>Data de início</label>
+                            <input type="datetime-local" id="datainiciaratendimento">
+                        </article>
+                    </form>
+
+                    <button id="botaoiniciar" class="verTodos">Iniciar Atendimento</button>
+                </section>
+
+                <section class="painel">
+                    <h2>Cancelar atendimento</h2>
+                    <form class="formulario2">
+                        <article>
+                            <label>Atendimento</label>
+                            <select id="atendimentoCancelar">
+                                <option value="">Selecione</option>
+                                <option>Atendimento 02 - Pedro Henrique</option>
+                                <option>Atendimento 05 - Camila Rodrigues</option>
+                                <option>Atendimento 07 - Juliana Ferreira</option>
+                                <option>Atendimento 09 - Matheus Gomes</option>
+                            </select>
+                        </article>
+                    </form>
+
+                    <button id="botaocancelar" class="verTodos">Cancelar Atendimento</button>
+                </section>
+            </article>
         </section>
 
         <h2 id="h2Atendimentos">Atendimentos Cadastrados</h2>
@@ -345,6 +346,18 @@
 
             <article class="cardAtendimento">
                 <h4>Atendimento 07</h4>
+                <p>Funcionário: Juliana Ferreira</p>
+                <p>Médico: Celso Ricardo</p>
+                <p>Descrição: Avaliação para trabalho em ambiente ruidoso</p>
+                <p>Início: —</p>
+                <p class="dataTermino">Término: —</p>
+                <p>Exame: Avaliação Psicossocial — Não iniciado</p>
+                <p class="resultadoAtendimento">Resultado: Aguardando</p>
+                <p class="statusatendimento">Não iniciado</p>
+            </article>
+
+            <article class="cardAtendimento">
+                <h4>Atendimento 08</h4>
                 <p>Funcionário: Fernanda Lima</p>
                 <p>Médico: Bruno Augusto</p>
                 <p>Descrição: Avaliação clínica de rotina</p>
@@ -357,13 +370,13 @@
             </article>
 
             <article class="cardAtendimento">
-                <h4>Atendimento 08</h4>
+                <h4>Atendimento 09</h4>
                 <p>Funcionário: Matheus Gomes</p>
                 <p>Médico: Eduardo Ribeiro</p>
                 <p>Descrição: Avaliação para trabalho em altura</p>
                 <p>Início: —</p>
                 <p class="dataTermino">Término: —</p>
-                <p>Exame: Avaliação Psicossocial — Não iniciado</p>
+                <p>Exame: Teste de Audição — Não iniciado</p>
                 <p class="resultadoAtendimento">Resultado: Aguardando</p>
                 <p class="statusatendimento">Não iniciado</p>
             </article>
