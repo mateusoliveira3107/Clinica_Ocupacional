@@ -258,23 +258,23 @@ main h2 {
 }
 
 #barra1 {
-    grid-template-columns: 4fr 9fr; /* primeira barra é 4 de 8, então é 50% */
+    grid-template-columns: 4fr 5fr; /* primeira barra é 4 de 8, então é 50% */
 }
 
 
 #barra2, #barra3 {
-    grid-template-columns: 2fr 9fr; /* a segunda barra é 2 de 8, é o mesmo que 1 de 4 */
+    grid-template-columns: 2fr 7fr; /* a segunda barra é 2 de 8, é o mesmo que 1 de 4 */
 }
 
 
 #barra4 {
-    grid-template-columns: 1fr 9fr; /* barras 3 e 4 são 1 de 8 */
+    grid-template-columns: 1fr 8fr; /* barras 3 e 4 são 1 de 8 */
 }
 
 #areaAtualizarAtendimentos {
     display: grid;
-    grid-template-columns: 1fr 1.1fr;
-    gap: 10px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
 }
 .painel {
     display: flex;
@@ -644,6 +644,9 @@ footer p {
         max-width: 100%;
         padding: 15px;
     }
+    #selecaoExames article label {
+        font-size: 13px;
+    }
 
     #secaoDados.dois {
         grid-template-columns:1fr;
@@ -661,7 +664,7 @@ footer p {
     }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 520px) {
     #selecaoExames {
         grid-template-columns: 1fr;
     }

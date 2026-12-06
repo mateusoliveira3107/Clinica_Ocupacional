@@ -1,4 +1,4 @@
-const botaoEnviar = document.getElementById('botaocadastro');
+const botaoEnviar = document.getElementById('botaomedico');
 const inputs = [
     document.getElementById('nomeMedico'),
     document.getElementById('cpf'),

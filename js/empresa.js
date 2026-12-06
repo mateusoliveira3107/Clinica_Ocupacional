@@ -1,4 +1,4 @@
-const botaoEnviar = document.getElementById('botaocadastro');
+const botaoEnviar = document.getElementById('botaoempresa');
 const inputs = [
     document.getElementById('nomeEmpresa'),
     document.getElementById('razaoSocial'),
