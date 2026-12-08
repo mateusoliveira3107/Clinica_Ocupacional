@@ -38,7 +38,7 @@ for (let i = 0; i < botoes.length; i++) {
         if (situacoes[i].textContent === "Ativo") {
             situacoes[i].textContent = "Inativo";
             botoes[i].textContent = "Ativar";
-            botoes[i].style.backgroundColor = "#0c9169"; // estou deixando os botões verdes se o médico estiver ativo
+            botoes[i].style.backgroundColor = "#0c9169"; // deixando os botões verdes se o médico estiver ativo
             alert("Médico Desativado!");
         } else {
             situacoes[i].textContent = "Ativo";
